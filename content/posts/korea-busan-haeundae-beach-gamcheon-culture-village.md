@@ -6,6 +6,7 @@ description: Haeundae and Gamcheon get grouped into one Busan day trip, but they
 slug: korea-busan-haeundae-beach-gamcheon-culture-village
 image_query: Gamcheon Culture Village colorful houses Busan
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-busan-haeundae-beach-gamcheon-culture-village-1788153609523.jpg
+answer: You can do Haeundae Beach and Gamcheon Culture Village in one day if you give each a half-day, because they sit on opposite sides of Busan. For Gamcheon, take Line 1 to Toseong Station, then village bus 1-1 or 2 from Exit 6 (around 1,400 won) or a short taxi up the hill, and wear comfortable shoes for the stairs.
 ---
 ## Two icons, opposite ends of the city
 

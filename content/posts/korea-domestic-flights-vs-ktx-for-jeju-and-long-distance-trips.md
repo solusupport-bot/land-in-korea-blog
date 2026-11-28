@@ -6,6 +6,7 @@ description: Jeju Island has zero rail connection to the mainland — no KTX, no
 slug: korea-domestic-flights-vs-ktx-for-jeju-and-long-distance-trips
 image_query: Domestic flights vs. KTX for Jeju and long-distance trips travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-domestic-flights-vs-ktx-for-jeju-and-long-distance-trips-1789360966302.jpg
+answer: For Jeju you have to fly (or take a long overnight ferry), since there is no rail link — Gimpo-Jeju is the world's busiest air route by scheduled seats. On the mainland, such as Seoul to Daegu, the KTX usually beats flying door to door once you count airport time.
 ---
 ## Quick comparison
 

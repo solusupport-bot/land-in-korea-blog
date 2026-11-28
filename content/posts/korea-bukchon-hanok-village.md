@@ -6,6 +6,7 @@ description: Bukchon isn't a museum — real families live in these hanok houses
 slug: korea-bukchon-hanok-village
 image_query: Bukchon Hanok Village traditional houses alley Seoul
 image: https://images.pexels.com/photos/20325768/pexels-photo-20325768.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+answer: Bukchon is a real, lived-in neighborhood, not a museum: walking the streets is free, but keep your voice down and stay off private doorsteps. Go early on a weekday, ideally before 9-10am, to beat the tour groups, and expect hills, stairs and uneven paving.
 ---
 ## It's a neighborhood, not an exhibit
 

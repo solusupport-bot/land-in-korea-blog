@@ -6,6 +6,7 @@ description: Gyeongbokgung closes on Tuesdays, the guard ceremony runs on a sche
 slug: korea-gyeongbokgung-palace
 image_query: Gyeongbokgung Palace guard ceremony Seoul
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-gyeongbokgung-palace-1788153610914.jpg
+answer: Gyeongbokgung costs 3,000 won for adults (as of late October 2026), is free if you wear a hanbok that meets the palace's rules, and closes on Tuesdays. The guard-changing ceremony runs at about 10:00 and 14:00, so arrive 10-15 minutes early.
 ---
 ## The detail that catches almost everyone off guard
 

@@ -6,6 +6,7 @@ description: Korea has no tipping culture, but a few situations quietly break th
 slug: korea-tipping-and-service-charges
 image_query: Korean restaurant receipt payment counter
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-tipping-and-service-charges-1790768632803.jpg
+answer: Don't tip in Korea — not taxis, restaurants or hotels. Some upscale and hotel restaurants add a mandatory 10% service charge on the bill, and when staff say something is "service", it means it's free.
 ---
 ## The short answer: don't tip, but read the receipt
 

@@ -6,6 +6,7 @@ description: Nami Island isn't reachable by a bridge you can walk across — it'
 slug: korea-nami-island-and-petite-france-day-trip
 image_query: Nami Island and Petite France day trip travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-nami-island-and-petite-france-day-trip-1789274189378.jpg
+answer: Nami Island admission, around 19,000 won, includes the round-trip ferry, and there's no bridge. Without a tour, take the ITX-Cheongchun from Yongsan or Cheongnyangni to Gapyeong (about an hour), then a taxi or bus 10-4 to the pier.
 ---
 ## The island you can't just drive onto
 

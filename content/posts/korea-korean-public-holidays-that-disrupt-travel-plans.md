@@ -6,6 +6,7 @@ description: Chuseok (harvest festival) and Seollal (Lunar New Year) aren't just
 slug: korea-korean-public-holidays-that-disrupt-travel-plans
 image_query: Korean public holidays that disrupt travel plans travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-korean-public-holidays-that-disrupt-travel-plans-1789447404462.jpg
+answer: Seollal and Chuseok disrupt travel most: KTX tickets go on sale exactly one month ahead and sell out within hours, and many small family restaurants close. Palaces, Jongmyo Shrine and the royal tombs are usually free during both holidays, and chains and convenience stores stay open.
 ---
 ## The three-day holiday most people don't plan for
 

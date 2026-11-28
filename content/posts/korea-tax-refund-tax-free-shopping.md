@@ -6,6 +6,7 @@ description: Most tourists lose their Tax Free refund before they even reach the
 slug: korea-tax-refund-tax-free-shopping
 image_query: Tax refund (Tax Free) shopping travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-tax-refund-tax-free-shopping-1788891490923.jpg
+answer: At certified stores you can get the tax taken off instantly at checkout for purchases between 15,000 and 1,000,000 won, up to about 5,000,000 won per trip. For airport refunds, keep the goods in your carry-on for customs inspection, and expect less than 10% back after operator fees.
 ---
 ## The mistake that costs people their refund
 

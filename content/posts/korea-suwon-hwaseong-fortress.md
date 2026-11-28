@@ -6,6 +6,7 @@ description: Hwaseong Fortress isn't a ruin you view from outside — it's a UNE
 slug: korea-suwon-hwaseong-fortress
 image_query: Suwon Hwaseong Fortress travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-suwon-hwaseong-fortress-1789351721396.jpg
+answer: Hwaseong Fortress's walls and grounds are free and open 24 hours. Take subway Line 1 to Suwon Station (about 50 minutes from Seoul Station) or a faster KTX/ITX, then walk 10 minutes to Paldalmun; Hwaseong Haenggung Palace charges separate admission.
 ---
 ## The mistake most visitors make at the gate
 

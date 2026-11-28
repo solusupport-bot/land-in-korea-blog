@@ -6,6 +6,7 @@ description: K-ETA is Korea's pre-arrival screening for visa-free travelers, and
 slug: korea-k-eta-visa-waiver-requirements
 image_query: airport departure board passport Korea travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-k-eta-visa-waiver-requirements-1791436364990.jpg
+answer: If your country isn't K-ETA exempt, apply for K-ETA before you book: it costs 10,000 won and is valid for up to three years. If your nationality is exempt, you still need to file the e-Arrival Card online within three days of your flight — and an approved K-ETA exempts you from the e-Arrival Card.
 ---
 ## The two systems people mix up
 

@@ -6,6 +6,7 @@ description: A jjimjilbang is a Korean public bathhouse with saunas, pools, and 
 slug: korea-jjimjilbang-etiquette
 image_query: Jjimjilbang Korean spa sauna public bath Seoul
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-jjimjilbang-etiquette-1788891480950.jpg
+answer: Jjimjilbangs are safe and welcoming for solo travelers. Bathing areas are separated by gender and fully nude, so shower before entering the pools; if you'd rather not be nude, you can skip the bathing area and use only the saunas.
 ---
 A jjimjilbang (찜질방) is a Korean public bathhouse complex. It's part spa, part sauna, part hostel. You pay a small entry fee (10,000-15,000 won, or $7-11 USD), remove your shoes, and access bathrooms, saunas, pools, resting areas, and sometimes sleeping rooms.
 

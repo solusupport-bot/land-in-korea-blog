@@ -7,6 +7,7 @@ slug: korea-national-museum-first-visit
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-national-museum-first-visit-20261029.jpg
 map_regions: seoul
 map_areas: seoul:Yongsan-gu
+answer: Admission to the National Museum of Korea's permanent halls and Children's Museum is free; some special exhibitions charge. Take Line 4 or the Gyeongui-Jungang Line to Ichon Station, Exit 2, and check the official notice for closure days before you go.
 ---
 
 ## What to know before visiting

@@ -6,6 +6,7 @@ description: A practical guide to hiking in Korea from Seoul by subway, with tip
 slug: korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture
 image_query: Bukhansan granite summit hikers
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture-1790768623702.jpg
+answer: Korean national parks have charged no entrance fee since 2007, and peaks like Bukhansan and Dobongsan are reachable by subway. Beginners can hike well-marked routes without a guide, but from about December to February bring simple chain crampons, because shaded granite stays icy.
 ---
 Most visitors plan a Korean hiking day around one famous mountain and a sunny forecast. The two things that actually decide the day are ones almost nobody checks: whether the trail they picked is legally open that week, and how they plan to get down a slab of polished granite once their legs are tired.
 

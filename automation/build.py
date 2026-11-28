@@ -290,8 +290,12 @@ def jsonld_data(graph):
 
 def site_entities(cfg, base):
     return [
+        # logo + sameAs let search/AI engines tie the site to the brand's own social
+        # profiles as one entity (2026-11-28 GEO/AEO). Profiles live in config.json.
         {"@type": "Organization", "@id": base + "/#organization",
-         "name": cfg["site_name"], "url": base + "/"},
+         "name": cfg["site_name"], "url": base + "/",
+         "logo": {"@type": "ImageObject", "url": f"{base}/{LOGO_ASSET_PATH}"},
+         **({"sameAs": cfg["same_as"]} if cfg.get("same_as") else {})},
         {"@type": "Organization", "@id": base + "/#editorial-team",
          "name": cfg["author"], "url": base + "/about",
          "parentOrganization": {"@id": base + "/#organization"}},
@@ -1542,9 +1546,14 @@ def reading_layout(post):
     for i, (title, section_body) in enumerate(sections, 1):
         section_id = f'guide-section-{i}'
         links.append(f'<li><a href="#{section_id}">{title}</a></li>')
+    # 2026-11-28 GEO/AEO: AI answer engines quote the first direct answer on the page.
+    # A post's optional `answer:` front matter (1-3 sentences, the actual verdict with
+    # numbers) goes here; without it we fall back to the meta description as before.
+    answer = (post.get("answer") or "").strip()
     summary = ('<aside class="reader-brief" aria-labelledby="reader-brief-title">'
-               '<p class="reader-eyebrow" id="reader-brief-title">AT A GLANCE</p>'
-               f'<p>{html.escape(post["description"])}</p>'
+               '<p class="reader-eyebrow" id="reader-brief-title">'
+               + ('QUICK ANSWER' if answer else 'AT A GLANCE') + '</p>'
+               f'<p>{html.escape(answer or post["description"])}</p>'
                '<a href="#reader-contents">Choose a section ↓</a></aside>')
     toc = ('<nav class="reader-toc" id="reader-contents" aria-label="In this guide">'
            '<details><summary>In this guide · jump to a section</summary><ol>'
@@ -1679,6 +1688,7 @@ def build():
     write_sitemap(cfg, base, posts)
     write_feed(cfg, base, posts)
     write_robots(base)
+    write_llms_txt(cfg, base, posts)
     write_cname(cfg)
     write_ads_txt(cfg)
     write_css()
@@ -1884,6 +1894,25 @@ def write_feed(cfg, base, posts):
 def write_robots(base):
     with open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
+
+
+def write_llms_txt(cfg, base, posts):
+    # 2026-11-28 GEO/AEO: llms.txt (llmstxt.org proposal) — a plain-markdown map of the
+    # site for AI assistants. Unproven ranking effect, but cheap and generated from the
+    # same post list as the sitemap, so it never drifts out of date.
+    lines = [f"# {cfg['site_name']}", "", f"> {cfg['site_tagline']}", "",
+             "Practical, source-checked guides for first-time visitors and foreign residents in Korea. "
+             "Each guide links the official sources it was checked against; prices and rules change, "
+             "so confirm time-sensitive details there.", "", "## Guides", ""]
+    for p in posts:
+        url = canonical_url(base, f'{base}/posts/{p["slug"]}.html')
+        desc = (p.get("answer") or p["description"]).replace("\n", " ").strip()
+        lines.append(f'- [{p["title"]}]({url}): {desc}')
+    lines += ["", "## About", "",
+              f"- [About and editorial policy]({canonical_url(base, base + '/about.html')})",
+              f"- [All guides]({canonical_url(base, base + '/guides')})", ""]
+    with open(os.path.join(SITE, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
 
 
 def write_cname(cfg):

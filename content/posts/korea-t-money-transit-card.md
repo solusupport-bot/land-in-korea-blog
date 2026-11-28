@@ -7,6 +7,7 @@ slug: korea-t-money-transit-card
 image_query: T-money card Korea transit payment Seoul subway
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-t-money-transit-card-1788891488635.jpg
 modified: 2026-10-22
+answer: Buy a T-money card if you're staying more than a day or two: single-journey tickets cost more per ride and carry a deposit you have to reclaim. T-money and Cashbee both work across the national transit network.
 ---
 When you arrive in Korea, one of the first things you should buy isn't food or souvenirs. It's a T-money card.
 

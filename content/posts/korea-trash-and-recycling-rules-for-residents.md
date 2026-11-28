@@ -6,6 +6,7 @@ description: Sorting recyclables isn't what actually trips people up in Korea �
 slug: korea-trash-and-recycling-rules-for-residents
 image_query: Trash and recycling rules for residents travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-trash-and-recycling-rules-for-residents-1788891493186.jpg
+answer: Buy general-waste bags (종량제 봉투) for your own district at a local convenience store or supermarket — bags from another district won't be collected. Food waste always goes separately, and furniture or appliances must be registered as bulky waste (대형폐기물) with your district office.
 ---
 ## The mistake that leaves your trash sitting on the curb
 

@@ -6,6 +6,7 @@ description: Korea's cafe culture is huge, but the unspoken rules for working fo
 slug: korea-cafes-as-workspaces-in-korea-unspoken-rules-of-study-cafes-franchise-chains-and-no-laptop-signs
 image_query: Korean cafe interior people working on laptops Seoul
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-cafes-as-workspaces-in-korea-unspoken-rules-of-study-cafes-franchise-chains-and-no-laptop-signs-1792730004498.jpg
+answer: Big franchise cafes like Starbucks, Twosome Place and Hollys are generally laptop-friendly, with plenty of outlets and no pressure to leave. Smaller independent cafes may post no-laptop signs, and for long sessions a paid study cafe, often open 24 hours, is better value than nursing one latte for hours.
 ---
 ## What matters here
 

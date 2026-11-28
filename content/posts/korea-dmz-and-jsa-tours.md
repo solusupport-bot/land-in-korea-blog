@@ -6,6 +6,7 @@ description: A DMZ tour and a JSA (Joint Security Area/Panmunjom) tour get blurr
 slug: korea-dmz-and-jsa-tours
 image_query: DMZ and JSA tours travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-dmz-and-jsa-tours-1788891474457.jpg
+answer: You can only visit the DMZ or JSA on a registered tour, not on your own or by public transport. As of late October 2026, a DMZ-only day tour runs about 70,000-95,000 won with lunch, a full day including the JSA about 96,000-135,000 won, and the JSA requires advance passport vetting.
 ---
 ## The mix-up that trips up most first-time bookings
 

@@ -6,6 +6,7 @@ description: You won't get in trouble for these ten habits, but Korean people wi
 slug: korea-first-timer-etiquette-common-mistakes
 image_query: Korean culture etiquette travelers manners
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-first-timer-etiquette-common-mistakes-1788533128590.jpg
+answer: Breaking Korean etiquette won't get you fined or arrested, but visible effort earns you better treatment. The priorities: wear a mask if you're sick, give your seat to elderly people, and never follow strangers into bars, which is the one mistake with real financial risk.
 ---
 Korea welcomes millions of international visitors annually. Myeongdong, Gangnam, Insadong—all packed with tourists. Most Korean people are genuinely tolerant and understanding toward visitors unfamiliar with local customs.
 

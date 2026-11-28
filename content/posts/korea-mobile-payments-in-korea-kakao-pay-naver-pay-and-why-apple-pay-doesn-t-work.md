@@ -6,6 +6,7 @@ description: Apple Pay barely works in Korea and Kakao Pay needs a local account
 slug: korea-mobile-payments-in-korea-kakao-pay-naver-pay-and-why-apple-pay-doesn-t-work
 image_query: mobile payment app korea phone
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-mobile-payments-in-korea-kakao-pay-naver-pay-and-why-apple-pay-doesn-t-work-1792827648375.jpg
+answer: For tourists, the simplest way to pay in Korea is a foreign contactless debit or credit card, accepted at nearly every terminal. Apple Pay works only with Korean-issued cards, and Kakao Pay or Naver Pay offer only limited prepaid modes without Korean identity verification.
 ---
 Tourists arriving in Korea with a phone full of working tap-to-pay habits are often surprised that it doesn't carry over. Apple Pay only works with a Korean-issued card at all, Google Pay depends on whether the terminal in front of you actually has an NFC reader, and the two payment apps every local actually uses — Kakao Pay and Naver Pay — are built around a QR/barcode system that assumes a Korean bank account. None of this makes paying in Korea harder, exactly, but it does mean the payment method you default to at home may not be the one that works best here.
 

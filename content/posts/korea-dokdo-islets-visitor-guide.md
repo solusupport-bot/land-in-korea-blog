@@ -7,6 +7,7 @@ description: Dokdo allows roughly 70 visitors per landing, once a day, weather p
 slug: korea-dokdo-islets-visitor-guide
 image_query: Dokdo islets rocky coastline East Sea South Korea
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-dokdo-islets-visitor-guide-1792730010796.jpg
+answer: You can only reach Dokdo by ferry from Dodong Port on Ulleungdo — there is no direct mainland ferry. As of late October 2026 the ferry costs roughly 120,000-140,000 won round trip, landing depends on sea conditions and is never guaranteed, and if you do land you get about 30 minutes ashore.
 ---
 ## You can't get there directly
 

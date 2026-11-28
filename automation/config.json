@@ -20,5 +20,9 @@
   },
   "goatcounter_code": "land-in-korea",
   "custom_domain": "landinkorea.com",
-  "adsense_publisher_id": "ca-pub-2512232793515624"
+  "adsense_publisher_id": "ca-pub-2512232793515624",
+  "same_as": [
+    "https://www.threads.com/@landinkorea",
+    "https://bsky.app/profile/landinkorea.bsky.social"
+  ]
 }

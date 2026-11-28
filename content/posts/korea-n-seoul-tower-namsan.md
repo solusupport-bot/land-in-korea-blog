@@ -6,6 +6,7 @@ description: You don't have to pay for the view at N Seoul Tower — the free pl
 slug: korea-n-seoul-tower-namsan
 image_query: N Seoul Tower Namsan skyline view
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-n-seoul-tower-namsan-1788153615389.jpg
+answer: You don't need a ticket for a great view: the free plaza at the base of N Seoul Tower is near the top of Namsan. The hike from Myeongdong takes about 30-40 minutes, the cable car and observation deck are separate tickets, and sunset is the most crowded time.
 ---
 ## The view most people pay for is already free
 

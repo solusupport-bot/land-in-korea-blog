@@ -6,6 +6,7 @@ description: CU, GS25, and 7-Eleven in Korea do a lot more than sell snacks — 
 slug: korea-convenience-store-hacks
 image_query: Convenience store hacks travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-convenience-store-hacks-1788891470445.jpg
+answer: Korean convenience stores handle far more than snacks: many CU and GS25 branches have bill-payment and printing kiosks and parcel counters. Topping up T-money at the counter is cash only, and only ATMs marked "Global ATM" take foreign cards — choose to be charged in KRW.
 ---
 ## The one thing most tourists never realize
 

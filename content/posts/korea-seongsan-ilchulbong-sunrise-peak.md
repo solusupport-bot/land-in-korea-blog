@@ -7,6 +7,7 @@ description: Seongsan Ilchulbong formed underwater and was once its own island b
 slug: korea-seongsan-ilchulbong-sunrise-peak
 image_query: Seongsan Ilchulbong sunrise peak Jeju volcanic crater
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-seongsan-ilchulbong-sunrise-peak-1792729826508.jpg
+answer: Seongsan Ilchulbong, part of Jeju's UNESCO World Heritage site, takes under 30 minutes to climb by wooden staircase, a steady uphill with little shade. Most listings put adult admission around 5,000 won, and the coastal path around the base is free.
 ---
 ## It used to be a separate island
 

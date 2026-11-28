@@ -6,6 +6,7 @@ description: Namdaemun looks like just another Seoul shopping street from outsid
 slug: korea-namdaemun-market
 image_query: korean traditional market street stalls
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-namdaemun-market-1788621653768.jpg
+answer: Namdaemun is a traditional wholesale market where you can bargain and should carry cash, while Myeongdong, a 10-minute walk away, has fixed-price chain stores. Entry is free, most visitor stalls keep daytime hours, and Sundays are quieter with some vendors closed.
 ---
 
 Namdaemun sits a 10-minute walk from [Myeongdong](https://landinkorea.com/posts/korea-myeongdong-shopping-district.html), and a lot of itineraries treat the two as one stop. They're not the same kind of shopping at all — one is a Joseon-era wholesale market that still runs largely on cash and negotiation, the other is duty-free storefronts and K-beauty flagships. Mixing up which one you're walking into is the actual mistake, not anything about the market itself.

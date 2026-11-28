@@ -6,6 +6,7 @@ description: Speaking on the phone on trains, not bowing, eating while walking â
 slug: korea-first-timer-mistakes-part-2
 image_query: Seoul subway etiquette Korean culture modern
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-first-timer-mistakes-part-2-1790907019691.jpg
+answer: The etiquette slip Koreans notice most is talking on the phone on the subway, so text instead. Avoid eating strong-smelling food on trains, and don't worry about bowing perfectly â€” the effort matters more than the form.
 ---
 ## Phone calls on public transit are the #1 offense
 

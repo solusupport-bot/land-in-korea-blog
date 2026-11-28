@@ -6,6 +6,7 @@ description: Korea uses the Korean won (₩). Here's exactly how to get cash, wh
 slug: korea-currency-card-payments
 image_query: Korean won currency Korea payment cards cash Seoul
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-currency-card-payments-1788891472412.jpg
+answer: Don't exchange much money before you go: withdrawing won from an ATM in Korea usually gets you 2-5% more than exchanging at home. Use a Visa or Mastercard for most purchases and carry 50,000-100,000 won in cash as a backup for street vendors, small restaurants and some taxis.
 ---
 Korea is primarily a card-based society, but cash still matters. Understanding the payment ecosystem before arrival saves you stress, fees, and confusion.
 

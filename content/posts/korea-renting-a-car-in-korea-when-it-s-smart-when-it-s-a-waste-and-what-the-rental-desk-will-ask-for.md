@@ -6,6 +6,7 @@ description: Driving is a real upgrade for some Korea trips and a costly liabili
 slug: korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for
 image_query: Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for-1790042702319.jpg
+answer: Rent a car for Jeju, the Gangwon coast or rural areas where buses are sparse, not for Seoul or Busan. Expect strict automated speed enforcement and low drink-driving limits, and use KakaoNavi, Naver Map or T-map, since Google Maps can't give proper driving directions in Korea.
 ---
 ## The short version
 

@@ -6,6 +6,7 @@ description: A Seoul attraction pass, bundling entry to multiple paid sites and 
 slug: korea-seoul-attraction-pass-comparison
 image_query: Seoul attraction pass comparison travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-seoul-attraction-pass-comparison-1789438228455.jpg
+answer: The Discover Seoul Pass (as of late October 2026: 50,000 won for 24 hours up to 130,000 won for 120 hours) pays off only on days packed with paid attractions, so add up your actual admissions first. If palaces are most of your plan, the 10,000-won four-palace ticket is cheaper, and the Go City Seoul pass no longer exists.
 ---
 ## Quick comparison
 

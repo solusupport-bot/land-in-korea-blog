@@ -6,6 +6,7 @@ description: Coin lockers at Korean subway stations look like the easy answer â€
 slug: korea-luggage-storage-forwarding-services
 image_query: Luggage storage & forwarding services travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-luggage-storage-forwarding-services-1788891483867.jpg
+answer: You can leave bags at staffed storage counters in both Incheon Airport terminals, or in subway T-Lockers paid by T-money or the app. Services such as LuggAgent, Safex and Zimcarry deliver bags between hotels and airports, and unclaimed locker items are removed after about five days.
 ---
 ## The coin locker gamble most first-timers lose
 

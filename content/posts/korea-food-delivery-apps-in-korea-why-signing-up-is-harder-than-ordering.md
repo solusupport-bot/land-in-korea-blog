@@ -6,6 +6,7 @@ description: Korea's delivery apps — Baemin, Coupang Eats and Yogiyo — deliv
 slug: korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering
 image_query: Food delivery apps in Korea: why signing up is harder than ordering travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering-1789965761000.jpg
+answer: Ordering food in Korea runs through Baemin, Coupang Eats and Yogiyo. The hard part is signing up: most apps want a Korean phone number, and payment usually goes through a Korean card or Kakao Pay or Naver Pay, though foreign cards work in some cases.
 ---
 ## The short version
 

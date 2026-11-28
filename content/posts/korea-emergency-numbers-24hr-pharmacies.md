@@ -6,6 +6,7 @@ description: 112 and 119 both work in English in Korea, but neither is usually t
 slug: korea-emergency-numbers-24hr-pharmacies
 image_query: Emergency numbers & 24hr pharmacies travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-emergency-numbers-24hr-pharmacies-1788891476523.jpg
+answer: Call 112 for police and 119 for fire or ambulance (the old 1339 line was merged into 119 in 2013), and 1330 for the 24/7 multilingual Korea Travel Hotline. To find a pharmacy open late, search 심야약국 or 24시간 약국 on Naver Map or Kakao Map; for a lost passport, contact your embassy.
 ---
 ## A number that stopped working over a decade ago
 

@@ -6,6 +6,7 @@ description: Hongdae (named for Hongik University) runs on a schedule most visit
 slug: korea-hongdae-nightlife-and-youth-culture-district
 image_query: Hongdae nightlife and youth culture district travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-hongdae-nightlife-and-youth-culture-district-1789265383348.jpg
+answer: Hongdae comes alive in the evening, peaking after about 9pm on Fridays and Saturdays, with busking clustered on weekend evenings. The Hongdae Free Market of handmade work runs Saturdays 1-6pm from March to November, free to enter.
 ---
 ## The schedule mistake almost everyone makes
 

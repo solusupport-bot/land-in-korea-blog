@@ -6,6 +6,7 @@ description: Insadong looks like a tourist strip until you realize it's Seoul's 
 slug: korea-insadong-traditional-culture-street
 image_query: Insadong traditional culture street travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-insadong-traditional-culture-street-1789137705764.jpg
+answer: Sunday is the best day for Insadong, when the main street is closed to cars from 10 a.m. to 10 p.m. Don't skip Ssamziegil's spiral of about 70 small shops, hanji paper crafts, or Jogyesa Temple, about a 10-minute walk away.
 ---
 ## Most visitors never leave the main street
 

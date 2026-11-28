@@ -7,6 +7,7 @@ description: Ulleungdo has no airport yet, so the only way in is a ferry from Po
 slug: korea-ulleungdo-island-guide
 image_query: Ulleungdo island volcanic coastline Dodong harbor South Korea
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-ulleungdo-island-guide-1792730029070.jpg
+answer: Ulleungdo is reachable only by ferry from Pohang (about two hours fifty minutes) or Mukho in Donghae (about two hours forty minutes), since its airport isn't expected before 2027. It's also the only departure point for Dokdo.
 ---
 ## There's still no airport
 

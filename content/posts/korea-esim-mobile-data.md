@@ -6,6 +6,7 @@ description: Staying connected in Korea is cheap and easy. Here's exactly how to
 slug: korea-esim-mobile-data
 image_query: Korea mobile phone SIM card eSIM data Seoul
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-esim-mobile-data-1788891478556.jpg
+answer: Most phones from the last five years work in Korea. An eSIM lets you keep your home SIM active while using Korean data, while a local SIM is easier to top up at a convenience store if your data runs out.
 ---
 Landing in Korea without mobile data is a genuine problem. Google Maps won't work. Apps won't load. You'll be dependent on finding WiFi to navigate, communicate, or handle emergencies. Within five minutes of arrival, you need internet connectivity.
 

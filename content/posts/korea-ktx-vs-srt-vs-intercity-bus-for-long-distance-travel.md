@@ -6,6 +6,7 @@ description: SRT merged into KTX on September 1, 2026, so the real long-distance
 slug: korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel
 image_query: KTX vs. SRT vs. intercity bus for long-distance travel travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel-1788111242708.jpg
+answer: SRT no longer exists as a separate service: since September 1, 2026 it has been part of the unified KTX network, and all high-speed bookings go through the KORAIL+ app, from either Seoul Station or Suseo Station. If seats sell out, Korail sells discounted standing tickets.
 ---
 ## Quick comparison
 

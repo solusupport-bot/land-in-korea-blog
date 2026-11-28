@@ -6,6 +6,7 @@ description: The Jinju Namgang Yudeung Festival fills a river with lanterns each
 slug: korea-jinju-namgang-yudeung-lantern-festival-when-to-go-and-how-to-get-there-from-seoul
 image_query: Jinju Namgang lantern festival Korea river night
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-jinju-namgang-yudeung-lantern-festival-when-to-go-and-how-to-get-there-from-seoul-1790768626412.jpg
+answer: Jinju is about three and a half to four hours from Seoul by direct train from Seoul Station or express bus. The lanterns light up at 6 p.m., so arrive before dusk, and book a room early or stay in nearby Changwon or Sacheon on festival weekends.
 ---
 The Jinju Namgang Yudeung Festival fills the Namgang River in Jinju, South Gyeongsang Province, with thousands of floating and hanging lanterns each autumn. It's one of the more dramatic festival photo opportunities in Korea and, being outside Seoul, one of the less crowded-with-tourists options if you're looking to get away from the capital for a night.
 

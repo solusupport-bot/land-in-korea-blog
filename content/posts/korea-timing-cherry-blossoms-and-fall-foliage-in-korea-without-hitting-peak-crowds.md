@@ -6,6 +6,7 @@ description: Korea's flower and foliage seasons move geographically from south t
 slug: korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds
 image_query: Timing cherry blossoms and fall foliage in Korea without hitting peak crowds travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds-1790043603811.jpg
+answer: Korea's cherry blossom and fall foliage seasons move across the country by region and shift every year, so follow the forecast for the place you're visiting. Go on a weekday, since popular mountain parks have long cable car and trailhead queues on autumn weekends, and book trains before hotels.
 ---
 ## What matters here
 

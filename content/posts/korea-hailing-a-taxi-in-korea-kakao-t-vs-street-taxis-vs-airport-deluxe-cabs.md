@@ -6,6 +6,7 @@ description: An honest guide to taxis in Korea: when Kakao T beats street hailin
 slug: korea-hailing-a-taxi-in-korea-kakao-t-vs-street-taxis-vs-airport-deluxe-cabs
 image_query: orange taxi Seoul night street
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-hailing-a-taxi-in-korea-kakao-t-vs-street-taxis-vs-airport-deluxe-cabs-1789620619897.jpg
+answer: You can sign up for Kakao T with a foreign phone number, but in-app payment often rejects foreign cards — pay the driver directly with card, cash or T-money, or use Kakao Mobility's K-RIDE app, which supports overseas cards. Deluxe (모범) taxis cost more but generally skip the late-night surcharge.
 ---
 ## Quick comparison
 

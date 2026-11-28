@@ -6,6 +6,7 @@ description: The Myeongdong street food scene everyone posts about doesn't exist
 slug: korea-myeongdong-shopping-district
 image_query: Myeongdong shopping street Seoul evening
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-myeongdong-shopping-district-1788153613992.jpg
+answer: Go to Myeongdong from late afternoon into the evening, when the street food stalls open. Prices are fixed at chain cosmetics and fashion stores, so look for the Tax Free sticker before you buy rather than haggling.
 ---
 ## The timing mistake almost everyone makes
 

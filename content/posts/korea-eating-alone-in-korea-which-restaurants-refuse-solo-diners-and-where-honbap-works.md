@@ -6,6 +6,7 @@ description: Much of Korean food is built for sharing, so a table for one can hi
 slug: korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works
 image_query: Eating alone in Korea: which restaurants refuse solo diners and where honbap works travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works-1789957324672.jpg
+answer: Eating alone in Korea is easy at single-portion places, but shared-pot dishes like budae jjigae, dakgalbi and jjimdak, and most Korean BBQ houses, usually have a two-serving minimum. Korean map app reviews often mention whether a restaurant is comfortable for one person.
 ---
 ## What matters here
 

@@ -6,6 +6,7 @@ description: The season that looks easiest to pack for in Korea usually catches 
 slug: korea-seasonal-packing-weather-tips
 image_query: Seasonal packing & weather tips travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-seasonal-packing-weather-tips-1788891485992.jpg
+answer: Pack for the season: spring (about March-May) brings yellow dust, so carry a KF94 mask; the jangma rainy season runs roughly late June to late July, so bring a compact umbrella and quick-dry clothes. Cherry blossoms reach Seoul in early April and peak for only about a week to ten days.
 ---
 ## The detail that wrecks most packing lists
 

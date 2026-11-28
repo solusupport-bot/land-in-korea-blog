@@ -6,6 +6,7 @@ description: Korea's medical system is tiered by design. A university hospital f
 slug: korea-hospital-vs-clinic-vs-pharmacy-in-korea-where-to-actually-go-when-you-get-sick
 image_query: Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-hospital-vs-clinic-vs-pharmacy-in-korea-where-to-actually-go-when-you-get-sick-1790129810248.jpg
+answer: For everyday illness, go to a small neighborhood clinic — signs ending in 의원 with a specialty such as 내과 (internal medicine) or 이비인후과 (ENT) — which usually takes walk-ins and sees you quickly. Big university hospitals are the slowest and most expensive choice for minor problems, and many clinics close for lunch and on Sundays.
 ---
 ## The short version
 

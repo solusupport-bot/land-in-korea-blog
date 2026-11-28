@@ -6,6 +6,7 @@ description: Jeju isn't on Korea's train network — only a flight or ferry gets
 slug: korea-jeju-island
 image_query: Jeju Island Hallasan volcanic coastline
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-jeju-island-1788153612591.jpg
+answer: You can only reach Jeju by flight or ferry — there is no train. Renting a car is the practical way to get around (bring an International Driving Permit), and the island deserves several days rather than a day trip from Seoul.
 ---
 ## No trains, no KTX
 

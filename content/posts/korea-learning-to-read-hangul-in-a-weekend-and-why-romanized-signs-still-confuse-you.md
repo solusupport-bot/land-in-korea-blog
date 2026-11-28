@@ -6,6 +6,7 @@ description: Hangul is a learnable 24-letter alphabet of square syllable blocks 
 slug: korea-learning-to-read-hangul-in-a-weekend-and-why-romanized-signs-still-confuse-you
 image_query: Learning to read Hangul in a weekend — and why romanized signs still confuse you travel
 image: https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/media-assets/images/korea-learning-to-read-hangul-in-a-weekend-and-why-romanized-signs-still-confuse-you-1790051958687.jpg
+answer: Hangul is an alphabet of 24 basic letters, and most people can sound out words after a few focused hours. It pays off immediately on menus, where many items are loanwords like 아메리카노 (americano), and Papago's camera translation covers the rest.
 ---
 ## What you actually need to know
 
