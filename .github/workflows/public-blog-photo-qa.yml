@@ -1,0 +1,83 @@
+name: Verify public blog photos once
+on:
+  push:
+    branches: ['qa/public-blog-photos-20261211']
+    paths: ['.github/workflows/public-blog-photo-qa.yml']
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install HTML and image readers
+        run: python -m pip install --user beautifulsoup4 Pillow
+      - name: Read public articles and decode photo files
+        shell: bash
+        run: |
+          python - <<'PY'
+          import concurrent.futures as futures
+          import io
+          import json
+          import threading
+          import time
+          from urllib.parse import urljoin, urlparse
+          from urllib.request import Request, urlopen
+          
+          from bs4 import BeautifulSoup
+          from PIL import Image
+          
+          base = 'https://landinkorea.com/'
+          hosts = {'landinkorea.com', 'www.landinkorea.com', 'res.klook.com'}
+          pace = threading.Lock()
+          def get(url):
+              if urlparse(url).scheme != 'https' or urlparse(url).hostname not in hosts:
+                  raise ValueError('Unexpected host: '+url)
+              for attempt in range(3):
+                  try:
+                      with pace:
+                          time.sleep(.18)
+                      req = Request(url, headers={'User-Agent': 'LandInKorea-Public-Photo-Check/1.0'})
+                      with urlopen(req, timeout=25) as response:
+                          return response.read(30*1024*1024)
+                  except Exception:
+                      if attempt == 2: raise
+                      time.sleep(attempt + 1)
+          raw = get(urljoin(base, 'home-ui/blog-index.js?t='+str(time.time_ns()))).decode('utf-8-sig')
+          posts = json.JSONDecoder().raw_decode(raw.split('=',1)[1].lstrip())[0]
+          print('PUBLIC INDEX',len(posts), 'with photo', sum(bool(p.get('image')) for p in posts), flush=True)
+          def article(p):
+              url = p['url']
+              try:
+                  page = BeautifulSoup(get(url), 'html.parser')
+                  body = page.select_one('main.post') or page.select_one('main article') or page.select_one('main')
+                  if not body: return url, 'Missing article element', []
+                  imgs = [i for i in body.find_all('img') if i.get('src')]
+                  if not imgs: return url, 'Missing article image', []
+                  urls = {urljoin(url, i['src']) for i in imgs}
+                  for i in body.select('img[srcset],source[srcset]'):
+                      urls.update(urljoin(url, pair.split()[0]) for pair in i['srcset'].split(',') if pair.strip())
+                  if not p.get('image'): return url,'Missing index image',sorted(urls)
+                  urls.add(urljoin(url,p['image']))
+                  return url, '', sorted(urls)
+              except Exception as e:
+                  return url, str(e), []
+          def decode(url):
+              try:
+                  im=Image.open(io.BytesIO(get(url)))
+                  im.load()
+                  if min(im.size)<64: return url,'small '+str(im.size)
+                  return url,''
+              except Exception as e: return url,str(e)
+          with futures.ThreadPoolExecutor(max_workers=4) as pool:
+              pages=list(pool.map(article,posts))
+              sources=sorted({s for _,_,urls in pages for s in urls})
+              photos=dict(pool.map(decode,sources))
+          errors=0
+          for url,problem,sources in pages:
+              issues=[(s,photos[s]) for s in sources if photos[s]]
+              if problem or issues:
+                  print('FAIL',url,problem,issues,flush=True)
+                  errors+=1
+          print('AUDIT RESULT:',len(pages),'articles;',len(pages)-errors,'with verified article and index photo;',len(photos),'unique image URLs;',sum(not x for x in photos.values()),'decoded; failed articles',errors,flush=True)
+          if errors or not pages: raise SystemExit(1)
+          PY
